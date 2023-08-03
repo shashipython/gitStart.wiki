@@ -7,3 +7,5 @@
 Screen![Krishna](https://t3.ftcdn.net/jpg/05/15/63/82/240_F_515638234_Leo0UBEay0ozXWnObkkxLRNJXM9xhdWG.jpg)
 
 > This hsi 
+import os,sys
+print(os.getcwd())
